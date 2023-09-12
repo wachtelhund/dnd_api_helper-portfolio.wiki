@@ -1,7 +1,7 @@
 ## Test 1, 09/12-23
-#### Success
+### Success
 #### Output
-```json
+```js
 [
   {
     index: 'weretiger-hybrid',
