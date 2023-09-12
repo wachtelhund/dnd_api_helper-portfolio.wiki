@@ -1,3 +1,7 @@
+# Automated tests
+Automated tests can be run with "npm test"
+
+# Manual tests
 ## Test 1: Installing
 ### Requirements
 * Internet connection
