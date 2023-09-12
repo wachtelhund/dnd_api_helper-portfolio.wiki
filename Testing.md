@@ -3,6 +3,7 @@
 * Internet connection
 ### Steps
 * In an empty project, run "npm install dnd_api_helper"
+* In the created package.json, add "type": "module"
 * Create an index.js file
 * Paste the following code in index.js: 
 ```js
