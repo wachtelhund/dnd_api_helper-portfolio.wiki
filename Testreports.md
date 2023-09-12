@@ -1,6 +1,7 @@
 ## Test 1, 09/12-23
 #### Success
 #### Output
+```json
 [
   {
     index: 'weretiger-hybrid',
@@ -103,3 +104,4 @@
     special_abilities: []
   }
 ]
+```
