@@ -591,3 +591,425 @@
   }
 }
 ```
+
+# getRandomSpells
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/4cab41f5-0985-439f-9e1c-141e59f6a743)
+```js
+{
+  "count": 2,
+  "results": [
+    {
+      "index": "guards-and-wards",
+      "name": "Guards and Wards",
+      "url": "/api/spells/guards-and-wards"
+    },
+    {
+      "index": "true-seeing",
+      "name": "True Seeing",
+      "url": "/api/spells/true-seeing"
+    }
+  ]
+}
+```
+# getRandomFeatures
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/6a5c2284-ca96-4304-b210-fb2baa6609c9)
+```js
+{
+  "count": 2,
+  "results": [
+    {
+      "index": "wizard-ability-score-improvement-5",
+      "name": "Ability Score Improvement",
+      "url": "/api/features/wizard-ability-score-improvement-5"
+    },
+    {
+      "index": "sculpt-spells",
+      "name": "Sculpt Spells",
+      "url": "/api/features/sculpt-spells"
+    }
+  ]
+}
+```
+
+# getClassFeatures
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/9798e7e0-bce7-4579-a21c-f05649ceeb90)
+```js
+{
+  "count": 2,
+  "results": [
+    {
+      "index": "wizard-ability-score-improvement-5",
+      "name": "Ability Score Improvement",
+      "url": "/api/features/wizard-ability-score-improvement-5"
+    },
+    {
+      "index": "sculpt-spells",
+      "name": "Sculpt Spells",
+      "url": "/api/features/sculpt-spells"
+    }
+  ]
+}
+```
+
+# isValidAmountSides
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/f5acc2a7-b457-4a91-a50e-be2bbf89dcb3)
+```js
+true
+```
+
+# roll
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/b7ecf740-dbcc-495e-aefa-6a560527e627)
+```js
+9
+```
+
+# rollMupltipleTimes
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/4e9799e6-a817-4a58-8c2d-ce49df299691)
+```js
+[
+  15,
+  10,
+  8,
+  10,
+  5
+]
+```
+# getRandomMonsters
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/30f73731-030c-4305-b37a-baf0db29416e)
+```js
+[
+  {
+    "index": "wereboar-hybrid",
+    "name": "Wereboar, Hybrid Form",
+    "size": "Medium",
+    "type": "humanoid",
+    "subtype": "human",
+    "alignment": "neutral evil",
+    "armor_class": [
+      {
+        "type": "natural",
+        "value": 11
+      }
+    ],
+    "hit_points": 78,
+    "hit_dice": "12d8",
+    "forms": [
+      {
+        "index": "wereboar-boar",
+        "name": "Wereboar, Boar Form",
+        "url": "/api/monsters/wereboar-boar"
+      },
+      {
+        "index": "wereboar-human",
+        "name": "Wereboar, Human Form",
+        "url": "/api/monsters/wereboar-human"
+      }
+    ],
+    "hit_points_roll": "12d8+24",
+    "speed": {
+      "walk": "30 ft."
+    },
+    "strength": 17,
+    "dexterity": 10,
+    "constitution": 15,
+    "intelligence": 10,
+    "wisdom": 11,
+    "charisma": 8,
+    "proficiencies": [
+      {
+        "value": 2,
+        "proficiency": {
+          "index": "skill-perception",
+          "name": "Skill: Perception",
+          "url": "/api/proficiencies/skill-perception"
+        }
+      }
+    ],
+    "damage_vulnerabilities": [],
+    "damage_resistances": [],
+    "damage_immunities": [
+      "bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered"
+    ],
+    "condition_immunities": [],
+    "senses": {
+      "passive_perception": 12
+    },
+    "languages": "Common",
+    "challenge_rating": 4,
+    "xp": 1100,
+    "special_abilities": [
+      {
+        "name": "Shapechanger",
+        "desc": "The wereboar can use its action to polymorph into a boar-humanoid hybrid or into a boar, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Charge (Boar or Hybrid Form Only)",
+        "desc": "If the wereboar moves at least 15 feet straight toward a target and then hits it with its tusks on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Relentless",
+        "desc": "If the wereboar takes 14 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.",
+        "usage": {
+          "type": "recharge after rest",
+          "rest_types": [
+            "short",
+            "long"
+          ]
+        }
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "multiattack_type": "action_options",
+        "desc": "The wereboar makes two attacks, only one of which can be with its tusks.",
+        "action_options": {
+          "choose": 1,
+          "type": "action",
+          "from": {
+            "option_set_type": "options_array",
+            "options": [
+              {
+                "option_type": "action",
+                "action_name": "Maul",
+                "count": 2,
+                "type": "melee"
+              },
+              {
+                "option_type": "multiple",
+                "items": [
+                  {
+                    "option_type": "action",
+                    "action_name": "Maul",
+                    "count": 1,
+                    "type": "melee"
+                  },
+                  {
+                    "option_type": "action",
+                    "action_name": "Tusks",
+                    "count": 1,
+                    "type": "melee"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "actions": []
+      },
+      {
+        "name": "Maul",
+        "desc": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage.",
+        "attack_bonus": 5,
+        "damage": [
+          {
+            "damage_type": {
+              "index": "bludgeoning",
+              "name": "Bludgeoning",
+              "url": "/api/damage-types/bludgeoning"
+            },
+            "damage_dice": "2d6+3"
+          }
+        ],
+        "actions": []
+      },
+      {
+        "name": "Tusks",
+        "desc": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage. If the target is a humanoid, it must succeed on a DC 12 Constitution saving throw or be cursed with wereboar lycanthropy.",
+        "attack_bonus": 5,
+        "damage": [
+          {
+            "damage_type": {
+              "index": "slashing",
+              "name": "Slashing",
+              "url": "/api/damage-types/slashing"
+            },
+            "damage_dice": "2d6+3"
+          }
+        ],
+        "actions": []
+      }
+    ],
+    "url": "/api/monsters/wereboar-hybrid",
+    "legendary_actions": []
+  }
+]
+```
+# getClassSpells
+![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/cb1f3254-9b82-4ec0-be08-8a4b16456312)
+```js
+{
+  "count": 33,
+  "results": [
+    {
+      "index": "bless",
+      "name": "Bless",
+      "url": "/api/spells/bless"
+    },
+    {
+      "index": "command",
+      "name": "Command",
+      "url": "/api/spells/command"
+    },
+    {
+      "index": "cure-wounds",
+      "name": "Cure Wounds",
+      "url": "/api/spells/cure-wounds"
+    },
+    {
+      "index": "detect-evil-and-good",
+      "name": "Detect Evil and Good",
+      "url": "/api/spells/detect-evil-and-good"
+    },
+    {
+      "index": "detect-magic",
+      "name": "Detect Magic",
+      "url": "/api/spells/detect-magic"
+    },
+    {
+      "index": "detect-poison-and-disease",
+      "name": "Detect Poison and Disease",
+      "url": "/api/spells/detect-poison-and-disease"
+    },
+    {
+      "index": "divine-favor",
+      "name": "Divine Favor",
+      "url": "/api/spells/divine-favor"
+    },
+    {
+      "index": "heroism",
+      "name": "Heroism",
+      "url": "/api/spells/heroism"
+    },
+    {
+      "index": "hunters-mark",
+      "name": "Hunter's Mark",
+      "url": "/api/spells/hunters-mark"
+    },
+    {
+      "index": "protection-from-evil-and-good",
+      "name": "Protection from Evil and Good",
+      "url": "/api/spells/protection-from-evil-and-good"
+    },
+    {
+      "index": "purify-food-and-drink",
+      "name": "Purify Food and Drink",
+      "url": "/api/spells/purify-food-and-drink"
+    },
+    {
+      "index": "shield-of-faith",
+      "name": "Shield of Faith",
+      "url": "/api/spells/shield-of-faith"
+    },
+    {
+      "index": "aid",
+      "name": "Aid",
+      "url": "/api/spells/aid"
+    },
+    {
+      "index": "branding-smite",
+      "name": "Branding Smite",
+      "url": "/api/spells/branding-smite"
+    },
+    {
+      "index": "find-steed",
+      "name": "Find Steed",
+      "url": "/api/spells/find-steed"
+    },
+    {
+      "index": "lesser-restoration",
+      "name": "Lesser Restoration",
+      "url": "/api/spells/lesser-restoration"
+    },
+    {
+      "index": "locate-object",
+      "name": "Locate Object",
+      "url": "/api/spells/locate-object"
+    },
+    {
+      "index": "magic-weapon",
+      "name": "Magic Weapon",
+      "url": "/api/spells/magic-weapon"
+    },
+    {
+      "index": "protection-from-poison",
+      "name": "Protection from Poison",
+      "url": "/api/spells/protection-from-poison"
+    },
+    {
+      "index": "zone-of-truth",
+      "name": "Zone of Truth",
+      "url": "/api/spells/zone-of-truth"
+    },
+    {
+      "index": "create-food-and-water",
+      "name": "Create Food and Water",
+      "url": "/api/spells/create-food-and-water"
+    },
+    {
+      "index": "daylight",
+      "name": "Daylight",
+      "url": "/api/spells/daylight"
+    },
+    {
+      "index": "dispel-magic",
+      "name": "Dispel Magic",
+      "url": "/api/spells/dispel-magic"
+    },
+    {
+      "index": "magic-circle",
+      "name": "Magic Circle",
+      "url": "/api/spells/magic-circle"
+    },
+    {
+      "index": "remove-curse",
+      "name": "Remove Curse",
+      "url": "/api/spells/remove-curse"
+    },
+    {
+      "index": "revivify",
+      "name": "Revivify",
+      "url": "/api/spells/revivify"
+    },
+    {
+      "index": "banishment",
+      "name": "Banishment",
+      "url": "/api/spells/banishment"
+    },
+    {
+      "index": "death-ward",
+      "name": "Death Ward",
+      "url": "/api/spells/death-ward"
+    },
+    {
+      "index": "guardian-of-faith",
+      "name": "Guardian of Faith",
+      "url": "/api/spells/guardian-of-faith"
+    },
+    {
+      "index": "locate-creature",
+      "name": "Locate Creature",
+      "url": "/api/spells/locate-creature"
+    },
+    {
+      "index": "dispel-evil-and-good",
+      "name": "Dispel Evil and Good",
+      "url": "/api/spells/dispel-evil-and-good"
+    },
+    {
+      "index": "geas",
+      "name": "Geas",
+      "url": "/api/spells/geas"
+    },
+    {
+      "index": "raise-dead",
+      "name": "Raise Dead",
+      "url": "/api/spells/raise-dead"
+    }
+  ]
+}
+```
+
+
+
+
