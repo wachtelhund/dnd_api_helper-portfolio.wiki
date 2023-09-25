@@ -24,3 +24,12 @@ console.log(monsters)
 ### Excpected result
 Three random monsters will be logged in the console of any challenge rating.
 
+## Running manual tests on the public api
+### Steps
+* Open the application folder locally in your terminal
+* run `npm run demo`
+* Open the link in the response
+* Fill in the class, function and possibly paramater field
+* Press execute function
+
+
