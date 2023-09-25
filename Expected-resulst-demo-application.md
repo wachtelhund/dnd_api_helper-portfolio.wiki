@@ -1,8 +1,8 @@
+# Explanation
+The following results are the return values of all public methods in the API excluding getters.
+The result recieved can vary due to randomizing functions however the format should reflect those seen below.
 # generateRandomizedCharacter
-
 ![image](https://github.com/wachtelhund/dnd_api_helper/assets/85429142/2cf1aa3c-94b1-4d9e-943c-997e9bc0ed19)
-
-### Expected output format
 ```js
 {
   "character": {
