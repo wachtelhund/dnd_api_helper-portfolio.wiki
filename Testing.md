@@ -21,7 +21,7 @@ console.log(monsters)
 ```
 * run "node index.js"
 
-### Excpected result
+### Expected result
 Three random monsters will be logged in the console of any challenge rating.
 
 ## Running manual tests on the public api
@@ -31,5 +31,7 @@ Three random monsters will be logged in the console of any challenge rating.
 * Open the link in the response
 * Fill in the class, function and possibly paramater field
 * Press execute function
+### Expected
+* The results format should reflect those reported [here](https://github.com/wachtelhund/dnd_api_helper/wiki/Expected-resulst-demo-application)
 
 
