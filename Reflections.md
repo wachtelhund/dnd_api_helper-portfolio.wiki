@@ -11,7 +11,10 @@
 ### Reflection
 In my codebase I've used several of the naming rules from Clean Code, Chapter 2. I found quite a few of the rules from the book to be redundant. An example of redundant rules could be **Make Meaningful Distictions**(20), as this could be seen as common sense. Alot of the rules however are great to keep and mind and reflect over as you're programming. One rule that really stuck with me was the **Pick One Word per Concept** which is a really nice way to make sure your names don't get to long while still revealing the intention of the function.
 
-Overall I believe that Clean Codes chapter on naming can be used as areference when uncertanty rises in a growing codebase. It will make the code overall more readable and even though it may seem trivial in smaller codebases, the true value of proper naming will be reveal itself more and more as the codebase grows and more people are developing or using that codebase.
+Overall I believe that Clean Codes chapter on naming can be used as a reference when uncertanty rises in a growing codebase. It will make the code overall more readable and even though it may seem trivial in smaller codebases, the true value of proper naming will be reveal itself more and more as the codebase grows and more people are developing or using that codebase.
+
+I feel like it can also help me personally by forcing me to define the functionality of the method, function or class in my mind before even writing any actual code. Considering rules like Make Meaningful Distinctions, this might very well make me think about the context in which I’m placing a function etc. Questions such as “Should these parameters really just be called player1 and player2 or should there be an actual Player class?”
+
 
 # Chapter 3, Functions
 | Class/Function name                                                                                                                          | Rules and reflections                                                                                                                                                                                                                                                                                                                                                      |
