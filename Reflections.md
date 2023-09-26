@@ -35,3 +35,5 @@ There were however some rules that were more complex and therefore required more
 The two rules from this chapter that really stuck with me are Function Arguments and Flag Arguments. The reason for this is because after reading Clean Code's perspective on functions I have gone back and looked at some of my old code and seen several places where I’ve broken these rules and could’ve come up with a much more consistent solution by actually creating a data class, this could also have converted some dyadic and even triadic functions into monadics. I’ve also seen cases where I could’ve divided a very large function that essentially already acts as two functions using a flag argument, into what it should have been from the start, two separate functions.
 
 Overall I believe that Clean Code’s chapter about functions have given me a lot to think about in regards to the functions I write and I will likely go back to this chapter later in my career for a refresher.
+
+## General reflection
