@@ -26,3 +26,12 @@ I feel like it can also help me personally by forcing me to define the functiona
 | \*\*generateRandomizedCharacter\*\*<br>Method in CharacterCreator class                                                                      | \*\*Argument Objects\*\*<br>This method takes two arguments, which is fine, however when the configuration needed to create a character will get overwhelming and<br>so will the the required arguments. A better more scalable solution for this would be to have an interface or a class (CharacterConfiguration) etc.<br>This would allow for a more scalable solution. |
 
 ### Reflection
+
+Chapter 3 of clean code walks you through some simple and some com
+plex rules or guidelines regarding functions and how they should be structured. Some of the rules were quite simple to understand such as Blocks and Indenting since it’s already common practice to use those things to create easy to read code. 
+
+There were however some rules that were more complex and therefore required more thought about how to actually put them into practice. An example of a more complex  rule is One Level of Abstraction per Function. I can see how I’ve broken this rule several times in my own code and that a better way would have to wrap the functionality with lower level abstractions into functions and then call these functions in a higher level abstraction method which in turn would be the one public to the users of the module.
+
+The two rules from this chapter that really stuck with me are Function Arguments and Flag Arguments. The reason for this is because after reading Clean Code's perspective on functions I have gone back and looked at some of my old code and seen several places where I’ve broken these rules and could’ve come up with a much more consistent solution by actually creating a data class, this could also have converted some dyadic and even triadic functions into monadics. I’ve also seen cases where I could’ve divided a very large function that essentially already acts as two functions using a flag argument, into what it should have been from the start, two separate functions.
+
+Overall I believe that Clean Code’s chapter about functions have given me a lot to think about in regards to the functions I write and I will likely go back to this chapter later in my career for a refresher.
